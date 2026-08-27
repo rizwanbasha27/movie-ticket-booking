@@ -1,0 +1,54 @@
+/* Global Styles */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: #111;
+    color: #fff;
+    padding: 30px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    color: #000;
+}
+
+/* Table Headers and Cells */
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Table Header */
+th {
+    background: #ff3d00;
+    color: #fff;
+}
+
+/* Buttons */
+.clear-btn,
+.back-btn,
+.delete-btn {
+    padding: 8px 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #ff3d00;
+    color: #fff;
+    transition: background 0.3s ease;
+}
+
+/* Button Hover Effect */
+.clear-btn:hover,
+.back-btn:hover,
+.delete-btn:hover {
+    background: #e63600;
+}

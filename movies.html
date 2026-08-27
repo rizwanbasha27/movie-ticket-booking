@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies</title>
+
+    <link rel="stylesheet" href="css/movies.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-film"></i> MovieBooking
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="history.html">Booking History</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="title">Now Showing</h1>
+
+    <div class="movies-container">
+    </div>
+
+    <script src="js/movies.js"></script>
+
+    <script>
+        const movies = [
+            ["Pushpa 2", 250, "Telugu"],
+            ["Salaar", 220, "Telugu"],
+            ["Leo", 200, "Tamil"],
+            ["Avengers", 300, "English"]
+        ];
+
+        const c = document.querySelector(".movies-container");
+
+        movies.forEach((m, i) => {
+            c.innerHTML += `
+                <div class="movie-card">
+                    <img src="https://picsum.photos/300/420?${i + 1}" alt="${m[0]}">
+                    <h2>${m[0]}</h2>
+                    <p>${m[2]}</p>
+                    <p class="price">₹${m[1]}</p>
+                    <button onclick="bookMovie('${m[0]}', ${m[1]})">
+                        Book Ticket
+                    </button>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+
+</html>

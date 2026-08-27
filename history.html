@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Booking History</title>
+    <link rel="stylesheet" href="css/history.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Booking History</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Movie</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Tickets</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="bookingTable">
+            </tbody>
+        </table>
+
+        <button class="clear-btn" onclick="clearBookings()">
+            Clear All
+        </button>
+
+        <br><br>
+
+        <a href="movies.html">
+            <button class="back-btn">
+                Book Again
+            </button>
+        </a>
+    </div>
+
+    <script src="js/history.js"></script>
+
+</body>
+
+</html>
